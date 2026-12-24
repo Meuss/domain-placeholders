@@ -1,0 +1,5 @@
+# Force HTTPS. The second condition avoids a redirect loop if SSL ends at a proxy.
+RewriteEngine On
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]

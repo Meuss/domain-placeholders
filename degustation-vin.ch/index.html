@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>degustation-vin.ch est à vendre</title>
+<meta name="description" content="Le nom de domaine degustation-vin.ch est à vendre. Écrivez-moi pour faire une offre.">
+<meta property="og:title" content="degustation-vin.ch est à vendre">
+<meta property="og:description" content="Écrivez-moi pour faire une offre.">
+<meta name="theme-color" content="#bfdcc8">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+@font-face { font-family: "Grenze Gotisch"; src: url(fonts/grenze-gotisch.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Albert Sans"; src: url(fonts/albert-sans.woff2) format("woff2"); font-weight: 400 700; font-display: swap; }
+
+:root {
+  --celadon: #bfdcc8;
+  --bottle: #123d2d;
+  --burgundy: #8c1236;
+}
+* { box-sizing: border-box; margin: 0; }
+
+body {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+  background: var(--celadon);
+  color: var(--bottle);
+  font: 500 clamp(1.125rem, 1.5vw, 1.35rem)/1.45 "Albert Sans", system-ui, sans-serif;
+}
+
+main { padding: clamp(1.75rem, 5vh, 3.5rem) 6vw 0; }
+h1 { font: 700 clamp(2.7rem, min(12.5vw, 17vh), 13rem)/.86 "Grenze Gotisch", Georgia, serif; letter-spacing: -.01em; }
+h1 span { display: block; white-space: nowrap; }
+.pitch { margin-top: 1.5rem; max-width: 34rem; }
+.keep { white-space: nowrap; }
+
+.mail {
+  display: inline-block;
+  margin-top: 1.25rem;
+  padding: .85rem 1.5rem;
+  border-radius: 99rem;
+  background: var(--burgundy);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: .2em;
+}
+.mail:hover { background: var(--bottle); }
+.mail:focus-visible { outline: 3px solid var(--bottle); outline-offset: 4px; }
+.others { margin-top: 1.25rem; font-size: 1.0625rem; }
+.others span { display: inline-block; margin-right: .5em; }
+
+/* A tasting flight, lightest to darkest, poured one glass after the other */
+.flight {
+  flex: 1 0 auto;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  padding: 1.5rem 6vw 0;
+}
+.flight::before { content: ""; position: absolute; inset: auto 0 0; height: 3.25rem; background: var(--bottle); }
+.glass { position: relative; flex: 0 1 auto; min-width: 0; height: clamp(12.5rem, 34vh, 26rem); align-self: flex-end; margin-bottom: 1.25rem; }
+.wine { animation: pour .9s cubic-bezier(.3, .7, .3, 1) both; animation-delay: calc(.3s + var(--n) * .3s); }
+@keyframes pour { from { transform: translateY(110px); } }
+@media (prefers-reduced-motion: reduce) { .wine { animation: none; } }
+@media (max-width: 40rem) { /* The hidden defs svg counts as the first child */ .glass:nth-of-type(odd) { display: none; } }
+</style>
+</head>
+<body>
+<main>
+  <h1><span>degustation-vin.ch</span> <span>est à vendre</span></h1>
+  <p class="pitch">Ce nom de domaine est à votre goût&nbsp;? <span class="keep">Écrivez-moi</span> pour faire une offre.</p>
+  <a class="mail" href="mailto:contact@thomasmiller.ch?subject=Offre%20pour%20degustation-vin.ch">contact@thomasmiller.ch</a>
+  <p class="others"><span lang="de">Diese Domain steht zum Verkauf.</span> <span lang="en">This domain is for sale.</span></p>
+</main>
+<div class="flight" aria-hidden="true">
+  <svg width="0" height="0" style="position:absolute">
+    <defs>
+      <clipPath id="bowl"><path d="M42 14Q12 130 46 180 66 208 90 208T134 180Q168 130 138 14z"/></clipPath>
+      <g id="empty">
+        <ellipse cx="90" cy="390" rx="56" ry="9" fill="#e3eee7"/>
+        <path d="M84 200h12v150q2 30 44 38H40q42-8 44-38z" fill="#fff"/>
+        <path d="M36 8Q2 130 40 184 62 216 90 216T140 184Q178 130 144 8z" fill="#fff" fill-opacity=".62"/>
+      </g>
+      <path id="shine" d="M50 34Q34 110 48 156" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="7" stroke-linecap="round"/>
+    </defs>
+  </svg>
+  <svg class="glass" viewBox="0 0 180 400"><use href="#empty"/><g clip-path="url(#bowl)"><g class="wine" style="--n:0"><path d="M0 112h180v110H0z" fill="#f0d35c"/><ellipse cx="90" cy="112" rx="66" ry="9" fill="#f9e89a"/></g></g><use href="#shine"/></svg>
+  <svg class="glass" viewBox="0 0 180 400"><use href="#empty"/><g clip-path="url(#bowl)"><g class="wine" style="--n:1"><path d="M0 112h180v110H0z" fill="#e59a2f"/><ellipse cx="90" cy="112" rx="66" ry="9" fill="#f4bd68"/></g></g><use href="#shine"/></svg>
+  <svg class="glass" viewBox="0 0 180 400"><use href="#empty"/><g clip-path="url(#bowl)"><g class="wine" style="--n:2"><path d="M0 112h180v110H0z" fill="#f2857f"/><ellipse cx="90" cy="112" rx="66" ry="9" fill="#fab0a8"/></g></g><use href="#shine"/></svg>
+  <svg class="glass" viewBox="0 0 180 400"><use href="#empty"/><g clip-path="url(#bowl)"><g class="wine" style="--n:3"><path d="M0 112h180v110H0z" fill="#b81e3f"/><ellipse cx="90" cy="112" rx="66" ry="9" fill="#d64a62"/></g></g><use href="#shine"/></svg>
+  <svg class="glass" viewBox="0 0 180 400"><use href="#empty"/><g clip-path="url(#bowl)"><g class="wine" style="--n:4"><path d="M0 112h180v110H0z" fill="#5c0c2b"/><ellipse cx="90" cy="112" rx="66" ry="9" fill="#862145"/></g></g><use href="#shine"/></svg>
+</div>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # Domain placeholders
 
-For-sale pages for two domains. Plain HTML and CSS, no build step.
+For-sale pages for three domains. Plain HTML and CSS, no build step.
 
 ## [assiette.ch](https://assiette.ch)
 
@@ -10,6 +10,10 @@ For-sale pages for two domains. Plain HTML and CSS, no build step.
 
 ![picole.ch](screenshots/picole.ch.png)
 
+## [degustation-vin.ch](https://degustation-vin.ch)
+
+![degustation-vin.ch](screenshots/degustation-vin.ch.png)
+
 ## Deploy
 
-Upload the contents of each domain's folder, including `fonts/`, to its web root over FTP.
+Upload the contents of each domain's folder, including `fonts/` and the hidden `.htaccess` (forces HTTPS), to its web root over FTP.
