@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>assiette.ch est à vendre</title>
+<meta name="description" content="Le nom de domaine assiette.ch est à vendre. Écrivez-moi pour faire une offre.">
+<meta property="og:title" content="assiette.ch est à vendre">
+<meta property="og:description" content="Écrivez-moi pour faire une offre.">
+<meta name="theme-color" content="#7fa3da">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+@font-face { font-family: Caprasimo; src: url(fonts/caprasimo.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "Albert Sans"; src: url(fonts/albert-sans.woff2) format("woff2"); font-weight: 400 700; font-display: swap; }
+
+:root {
+  --navy: #14305f;
+  --blue: #2456a6;
+  --mustard: #f6bd2c;
+  --plate: #fff;
+  --check: 3.5rem;
+}
+* { box-sizing: border-box; margin: 0; }
+
+body {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  grid-template-columns: 100%;
+  align-items: center;
+  overflow-x: hidden;
+  color: var(--navy);
+  font: 500 1.125rem/1.5 "Albert Sans", system-ui, sans-serif;
+  /* Gingham: two translucent stripes that darken where they cross */
+  background:
+    repeating-linear-gradient(0deg, rgb(36 86 166 / .5) 0 var(--check), transparent 0 calc(var(--check) * 2)),
+    repeating-linear-gradient(90deg, rgb(36 86 166 / .5) 0 var(--check), transparent 0 calc(var(--check) * 2)),
+    #f4f8ff;
+}
+
+.setting { display: flex; align-items: center; justify-content: center; gap: clamp(1rem, 3vw, 3.5rem); }
+
+/* On phones the plate is wider than the screen, so the text keeps its size */
+.plate {
+  flex: none;
+  width: clamp(33rem, 138vw, 42rem);
+  aspect-ratio: 1;
+  margin: 2rem 0;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  background: radial-gradient(closest-side, var(--plate) 71%, #d5dfef 72%, #f3f7fd 75%, var(--plate) 94%, var(--blue) 94.4%);
+  box-shadow: 0 .5rem 0 #1b427f, 0 1.75rem 2.5rem rgb(20 48 95 / .45);
+}
+.food { width: min(88vw, 27rem); }
+
+h1 { font: 400 clamp(2.9rem, 14.5vw, 4rem)/1 Caprasimo, Georgia, serif; letter-spacing: -.02em; }
+h1 span { display: block; }
+p { margin: 1.25rem auto 0; max-width: 19rem; text-wrap: balance; }
+
+.keep { white-space: nowrap; }
+
+.mail {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: .85rem 1.4rem;
+  border-radius: 99rem;
+  background: var(--mustard);
+  color: var(--navy);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: .2em;
+}
+.mail:hover { background: var(--navy); color: #fff; }
+.mail:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
+
+.others { font-size: 1rem; line-height: 1.4; }
+.others span { display: block; }
+
+.cutlery { display: none; flex: none; height: min(66vh, 36rem); filter: drop-shadow(0 .5rem .5rem rgb(20 48 95 / .4)); }
+
+@media (min-width: 60rem) {
+  .setting { --size: clamp(37rem, min(88vh, 60vw), 54rem); }
+  .plate { width: var(--size); }
+  .food { width: 68%; }
+  h1 { font-size: calc(var(--size) * .108); }
+  .cutlery { display: block; }
+}
+</style>
+</head>
+<body>
+<main class="setting">
+  <svg class="cutlery" viewBox="0 0 60 400" fill="#fff" aria-hidden="true">
+    <path d="M8 6q0-5 4-5t4 5v82h6V6q0-5 4-5t4 5v82h6V6q0-5 4-5t4 5v82h6V6q0-5 4-5t4 5v100q0 30-17 36l5 236q0 21-12 21t-12-21l5-236Q8 136 8 106z"/>
+  </svg>
+  <div class="plate">
+    <div class="food">
+      <h1><span>assiette.ch</span> <span>est à vendre</span></h1>
+      <p>Ce nom de domaine vous met en appétit&nbsp;? <span class="keep">Écrivez-moi</span> pour faire une offre.</p>
+      <a class="mail" href="mailto:contact@thomasmiller.ch?subject=Offre%20pour%20assiette.ch">contact@thomasmiller.ch</a>
+      <p class="others"><span lang="de">Diese Domain steht zum Verkauf.</span> <span lang="en">This domain is for sale.</span></p>
+    </div>
+  </div>
+  <svg class="cutlery" viewBox="0 0 60 400" fill="#fff" aria-hidden="true">
+    <path transform="matrix(-1 0 0 1 60 0)" d="M18 1q30 30 28 130 0 50-8 72l4 175q0 21-12 21t-12-21z"/>
+  </svg>
+</main>
+</body>
+</html>
